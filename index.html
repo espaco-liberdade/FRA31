@@ -1,0 +1,1319 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula 31: Viagens e Aeroportos - Francês</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Fontes Google (Playfair para títulos, Inter para leitura limpa) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --france-blue: #0055A4;
+            --france-red: #EF4135;
+            --france-white: #FFFFFF;
+            --text-dark: #1f2937;
+            --bg-color: #f3f4f6;
+            --card-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        body { 
+            font-family: 'Inter', sans-serif; 
+            background-color: var(--bg-color); 
+            color: var(--text-dark); 
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+
+        .title-font { font-family: 'Playfair Display', serif; }
+        .fr-blue-text { color: var(--france-blue); }
+        .fr-red-text { color: var(--france-red); }
+
+        /* Container Principal com margens seguras para Mobile */
+        .page-container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            background: white;
+            min-height: 100vh;
+            box-shadow: 0 0 20px rgba(0,0,0,0.05);
+        }
+
+        /* Botão Menu (Topo e Rodapé) */
+        .menu-btn {
+            display: block;
+            background-color: var(--text-dark);
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1em;
+            margin-bottom: 30px;
+            transition: all 0.3s ease;
+            box-shadow: var(--card-shadow);
+        }
+        .menu-btn:hover {
+            background-color: var(--france-blue);
+            transform: translateY(-2px);
+        }
+
+        /* Introdução do Módulo 4 */
+        .module-intro { 
+            background-color: var(--france-blue); 
+            color: white; 
+            padding: 2rem; 
+            border-radius: 12px; 
+            text-align: center; 
+            margin-bottom: 2.5rem; 
+            box-shadow: var(--card-shadow);
+        }
+        .module-intro h2 { font-family: 'Playfair Display', serif; font-size: 2.2rem; margin: 0;}
+        .module-intro h3 { font-size: 1.3rem; font-weight: 600; opacity: 0.9; margin-top: 0.5rem; text-transform: uppercase; letter-spacing: 1px;}
+        .module-intro p { margin-top: 1rem; line-height: 1.6; font-size: 1.05rem;}
+
+        /* Cabeçalho da Aula */
+        .lesson-header { 
+            padding: 2rem 1.5rem; 
+            background: linear-gradient(to bottom right, #f0f5ff, #e0ebff);
+            border-left: 8px solid var(--france-blue); 
+            text-align: center; 
+            border-radius: 12px; 
+            margin-bottom: 2.5rem;
+        }
+        .lesson-header h2 { font-size: 1.2rem; color: var(--france-red); font-weight: 700; text-transform: uppercase; letter-spacing: 1px;}
+        .lesson-header h1 { font-size: 2.4rem; color: var(--france-blue); margin: 0.5rem 0; line-height: 1.2; }
+        .lesson-header p { font-size: 1.05rem; color: #4b5563; margin-top: 1rem; }
+
+        /* Títulos de Seção */
+        .section-header { 
+            font-family: 'Playfair Display', serif; 
+            font-size: 1.8rem; 
+            color: var(--france-blue); 
+            border-bottom: 3px solid var(--france-blue); 
+            padding-bottom: 0.5rem; 
+            margin-top: 2.5rem; 
+            margin-bottom: 1.5rem; 
+            display: flex; 
+            align-items: center; 
+        }
+        .section-header span { font-size: 2rem; margin-right: 0.8rem; }
+
+        /* Caixas de Texto (Gramática/Dicas) */
+        .grammar-box { 
+            background-color: #f9fafb; 
+            border: 1px solid #e5e7eb; 
+            border-radius: 12px; 
+            padding: 1.5rem; 
+            margin-bottom: 1.5rem; 
+        }
+        .grammar-box h4 { 
+            font-family: 'Playfair Display', serif; 
+            font-size: 1.4rem; 
+            color: var(--france-blue); 
+            margin-top: 0; 
+            margin-bottom: 1rem; 
+        }
+        
+        /* Dica de Pronúncia */
+        .pronunciation-tip { 
+            background-color: #fffbe6; 
+            border: 1px solid #fde68a; 
+            border-left: 5px solid #f59e0b; 
+            padding: 1.5rem; 
+            margin-top: 1.5rem; 
+            margin-bottom: 1.5rem;
+            border-radius: 12px; 
+        }
+        .pronunciation-tip h4 { color: #b45309; font-family: 'Playfair Display', serif; font-size: 1.3rem; margin-bottom: 0.8rem; margin-top: 0;}
+        .ipa-sound { font-weight: bold; color: #b45309; }
+
+        /* Tabelas Clássicas Otimizadas (Para Gramática) */
+        .table-wrapper { overflow-x: auto; margin-top: 1rem; margin-bottom: 1rem; border-radius: 8px; border: 1px solid #d1d5db; }
+        .grammar-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; min-width: 400px; }
+        .grammar-table th, .grammar-table td { border: 1px solid #d1d5db; padding: 12px; text-align: left; vertical-align: middle; }
+        .grammar-table th { background-color: #dbeafe; color: #1e3a8a; font-weight: 600; }
+        .grammar-table tr:nth-child(even) { background-color: #f3f4f6; }
+
+        /* Botão de Áudio Inline (Para as Tabelas de Gramática) */
+        .inline-audio-btn {
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-size: 1.1em;
+            margin-left: 6px;
+            color: var(--france-blue);
+            transition: transform 0.2s;
+            padding: 0;
+            vertical-align: middle;
+        }
+        .inline-audio-btn:hover {
+            transform: scale(1.2);
+        }
+
+        /* ========================================================
+           GRID RESPONSIVO DE CARDS (Para Frases e Vocabulário)
+           ======================================================== */
+        .vocab-grid {
+            display: grid;
+            grid-template-columns: 1fr; /* 1 coluna no mobile */
+            gap: 15px;
+            margin-top: 1.5rem;
+            margin-bottom: 2.5rem;
+        }
+        @media (min-width: 600px) {
+            .vocab-grid { grid-template-columns: 1fr 1fr; } /* 2 colunas no desktop/tablet */
+        }
+
+        .vocab-item {
+            background-color: #ffffff;
+            border: 1px solid #e5e7eb;
+            border-radius: 10px;
+            padding: 16px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            border-left: 4px solid var(--france-blue);
+        }
+
+        /* Topo do Card: Exemplo em Francês + Botão de Áudio */
+        .vocab-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 10px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #f3f4f6;
+        }
+        .vocab-fr {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            padding-right: 10px;
+        }
+        .vocab-ipa-word {
+            display: block;
+            font-family: Consolas, monospace;
+            font-size: 0.9rem;
+            color: var(--france-red);
+            margin-top: 4px;
+        }
+        
+        /* Botão de Áudio */
+        .audio-btn {
+            background-color: #f0f5ff;
+            border: 1px solid #dbeafe;
+            border-radius: 50%;
+            width: 44px;
+            height: 44px;
+            font-size: 1.2rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.2s;
+            flex-shrink: 0;
+            color: var(--france-blue);
+        }
+        .audio-btn:hover, .audio-btn:active {
+            background-color: var(--france-blue);
+            color: white;
+            transform: scale(1.05);
+        }
+
+        /* Detalhes do Card */
+        .vocab-details {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+        .vocab-pt {
+            font-size: 0.95rem;
+            color: #374151;
+            font-weight: 600;
+        }
+        .vocab-tip {
+            font-size: 0.85rem;
+            color: #6b7280;
+            font-style: italic;
+            background: #f9fafb;
+            padding: 6px;
+            border-radius: 4px;
+            margin-top: 4px;
+        }
+
+        /* Texto e Quiz */
+        .text-container { background-color: #fff; border: 1px solid #e5e7eb; padding: 1.5rem; border-radius: 12px; line-height: 1.6; margin-bottom: 1.5rem;}
+        .quiz-container { background-color: #f0f5ff; border: 1px solid #93c5fd; padding: 1.5rem; margin-top: 1.5rem; border-radius: 12px; }
+        .quiz-container ol { list-style-type: decimal; padding-left: 1.5rem; }
+        .quiz-container li { margin-bottom: 1rem; font-weight: 600;}
+        .quiz-container ul { list-style-type: upper-alpha; padding-left: 1.5rem; margin-top: 0.5rem; font-weight: 400;}
+        
+        /* Secção 6: Exercícios */
+        .exercises-container { background-color: #fafafa; border: 1px solid #e5e7eb; padding: 1.5rem; border-radius: 12px; }
+        .exercises-container ol { list-style-type: decimal; padding-left: 1.5rem; }
+        .exercises-container li { margin-bottom: 0.8rem; }
+        .fill-in-blank { display: inline-block; width: 100px; border-bottom: 1px solid #999; margin: 0 5px; text-align: center; }
+
+        /* Acordeão (Gabarito) */
+        details { cursor: pointer; margin-top: 1.5rem; background: white; border: 1px solid #e5e7eb; border-radius: 8px; padding: 10px; }
+        summary { font-weight: 600; color: var(--france-blue); padding-left: 5px; outline: none; }
+        .answer { background-color: #e0f2fe; padding: 1rem; border-radius: 5px; margin-top: 1rem; font-size: 0.95rem; color: #1e3a8a;}
+
+        /* Rodapé */
+        .page-footer { margin-top: 3rem; padding-top: 1rem; text-align: center; }
+        .footer-line { display: flex; height: 4px; width: 100%; margin-top: 1rem; }
+    </style>
+</head>
+<body>
+
+    <div class="page-container">
+        
+        <!-- Botão Voltar ao Menu (TOPO) -->
+        <a href="https://espaco-liberdade.github.io/FRA/" class="menu-btn">
+            ⬅ VOLTAR AO MENU PRINCIPAL
+        </a>
+
+        <!-- Introdução ao Módulo 4 -->
+        <section class="module-intro">
+            <h2>Módulo 4: Cultura e Comunicação</h2>
+            <h3>Bem-vindo(a) ao Nível B2!</h3>
+            <p>Felicitações! Chegar ao nível B2 significa que já tem uma base sólida e está pronto para refinar a sua expressão. Neste módulo, vamos mergulhar em temas culturais, aprender a debater ideias, a expressar opiniões com mais nuances e a compreender textos mais complexos. O foco será em estruturas gramaticais avançadas que lhe permitirão comunicar de forma mais precisa, formal e idiomática. É o passo decisivo para a verdadeira fluência. <strong class="text-white bg-red-500 px-2 py-1 rounded ml-1">Allons-y !</strong></p>
+        </section>
+
+        <!-- Secção 1: Apresentação da Aula -->
+        <header class="lesson-header">
+            <h2>Aula 31</h2>
+            <h1 class="title-font">Viagens e Aeroportos</h1>
+            <p><strong>Tema Central:</strong> Procedimentos de check-in, bagagem e controlo de segurança. <br>
+            <strong>Foco Gramatical:</strong> A Voz Passiva (La Voix Passive).</p>
+        </header>
+
+        <!-- Secção 2: Aula Gramatical -->
+        <section>
+            <h3 class="section-header"><span>📖</span>Aula Gramatical</h3>
+            
+            <div class="grammar-box">
+                <h4>Subtópico 1: A Voz Passiva (La Voix Passive)</h4>
+                <p>A voz passiva é usada para mudar o foco de uma frase. Em vez de focar em quem faz a ação (o sujeito), foca-se em quem ou o que recebe a ação. É muito comum em contextos formais, notícias e anúncios (como nos aeroportos!).</p>
+                <p class="mt-4 font-bold text-gray-800">Formação:</p>
+                <p class="mt-2 text-lg text-blue-700 font-semibold text-center">Sujeito + Verbo <code>ÊTRE</code> (conjugado no tempo da frase original) + Particípio Passado + <code>par</code> (pelo/pela) + Agente</p>
+                <p class="mt-4 p-3 bg-red-50 border-l-4 border-red-500 rounded text-sm text-gray-800"><strong>A Regra Chave:</strong> O particípio passado na voz passiva comporta-se como um adjetivo e <strong>concorda sempre em género e número com o novo sujeito</strong>.</p>
+            </div>
+
+            <div class="grammar-box">
+                <h4>Subtópico 2: Transformar da Ativa para a Passiva</h4>
+                <p>Vejamos o mecanismo de transformação com um exemplo:</p>
+                
+                <ul class="list-disc pl-5 mt-2 space-y-2 text-gray-700">
+                    <li><strong>Frase Ativa:</strong> L'agent <em>contrôle</em> les passeports. <button class="inline-audio-btn text-xs" onclick="playAudio(`L'agent contrôle les passeports.`)">🔊</button> <span class="text-gray-500">(O agente <em>controla</em> os passaportes.)</span></li>
+                    <li><strong>Análise:</strong> Sujeito: <code>L'agent</code> | Verbo: <code>contrôle</code> (Presente) | Objeto Direto: <code>les passeports</code></li>
+                    <li class="mt-4 font-semibold text-blue-800">Transformação para a Passiva:</li>
+                    <li>1. O objeto direto (<code>les passeports</code>) torna-se o novo sujeito.</li>
+                    <li>2. O verbo <code>être</code> é conjugado no mesmo tempo que o verbo original (<code>contrôle</code> -> presente): <code>sont</code>.</li>
+                    <li>3. O verbo original passa a particípio passado e concorda com o novo sujeito: <code>contrôlés</code>.</li>
+                    <li>4. O sujeito original torna-se o agente, introduzido por <code>par</code>: <code>par l'agent</code>.</li>
+                    <li class="mt-4 font-bold">Frase Passiva: Les passeports sont contrôlés par l'agent. <button class="inline-audio-btn text-xs" onclick="playAudio(`Les passeports sont contrôlés par l'agent.`)">🔊</button><br><span class="text-sm font-normal text-gray-600">(Os passaportes são controlados pelo agente.)</span></li>
+                </ul>
+
+                <div class="table-wrapper mt-6">
+                    <table class="grammar-table">
+                        <thead>
+                            <tr>
+                                <th>Tempo Verbal</th>
+                                <th>Frase Ativa</th>
+                                <th>Frase Passiva</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Présent</strong></td>
+                                <td>La compagnie <strong>annule</strong> le vol. <button class="inline-audio-btn text-xs" onclick="playAudio(`La compagnie annule le vol.`)">🔊</button></td>
+                                <td>Le vol <strong>est annulé</strong> par la compagnie. <button class="inline-audio-btn text-xs" onclick="playAudio(`Le vol est annulé par la compagnie.`)">🔊</button></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Passé Composé</strong></td>
+                                <td>La police <strong>a trouvé</strong> la valise. <button class="inline-audio-btn text-xs" onclick="playAudio(`La police a trouvé la valise.`)">🔊</button></td>
+                                <td>La valise <strong>a été trouvée</strong> par la police. <button class="inline-audio-btn text-xs" onclick="playAudio(`La valise a été trouvée par la police.`)">🔊</button></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Futur Simple</strong></td>
+                                <td>On <strong>annoncera</strong> la porte d'embarquement. <button class="inline-audio-btn text-xs" onclick="playAudio(`On annoncera la porte d'embarquement.`)">🔊</button></td>
+                                <td>La porte d'embarquement <strong>sera annoncée</strong>. <button class="inline-audio-btn text-xs" onclick="playAudio(`La porte d'embarquement sera annoncée.`)">🔊</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                
+                <p class="mt-4 text-gray-700"><strong>Nota:</strong> Muitas vezes, o agente (<code>par ...</code>) não é mencionado, especialmente se for óbvio, desconhecido ou irrelevante. Ex: <em>Ma valise a été perdue.</em> <button class="inline-audio-btn text-sm" onclick="playAudio(`Ma valise a été perdue.`)">🔊</button> (A minha mala foi perdida.) - não importa por quem.</p>
+            </div>
+
+            <div class="pronunciation-tip">
+                <h4>💡 Dica de Pronúncia: O som <code>oi</code> /wa/</h4>
+                <p>A combinação das letras <code>oi</code> em francês produz o som <span class="ipa-sound">/wa/</span>, como na palavra <code>voix</code> (voz) ou <code>boire</code> (beber). Para o fazer, comece com os lábios arredondados como para um "u" e deslize rapidamente para um "a" aberto.</p>
+                <p class="mt-2">Pratique com palavras do vocabulário: <code>un vol</code> <span class="ipa-sound">/vɔl/</span> <button class="inline-audio-btn text-sm" onclick="playAudio(`un vol`)">🔊</button> (um voo) vs. <code>la voix</code> <span class="ipa-sound">/vwa/</span> <button class="inline-audio-btn text-sm" onclick="playAudio(`la voix`)">🔊</button> (a voz) ou <code>voir</code> <span class="ipa-sound">/vwaʁ/</span> <button class="inline-audio-btn text-sm" onclick="playAudio(`voir`)">🔊</button> (ver). A distinção é muito importante.</p>
+            </div>
+        </section>
+
+        <!-- Secção 3: Frases do Tema (Convertidas em Mobile Cards) -->
+        <section>
+            <h3 class="section-header"><span>🗣️</span>Frases do Tema</h3>
+            <p class="mb-4 text-gray-600">Ouça atentamente a pronúncia de cada frase e tente repetir em voz alta. Clique no botão de áudio 🔊 para escutar a voz nativa.</p>
+
+            <!-- Grupo 1: Avisos e Problemas com Voos (Passiva) -->
+            <h4 class="title-font text-2xl text-center fr-blue-text mt-8 mb-4">Avisos e Estado dos Voos</h4>
+            <div class="vocab-grid">
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Le vol pour Lisbonne a été annulé. <span class="vocab-ipa-word">/lə vɔl puʁ liz.bɔn a e.te a.ny.le/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Le vol pour Lisbonne a été annulé.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">O voo para Lisboa foi cancelado.</div>
+                        <div class="vocab-tip">Pronúncia: le vóle pur liz-bóne á ê-tê a-nu-lê</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">La porte d'embarquement vient d'être annoncée. <span class="vocab-ipa-word">/la pɔʁt dɑ̃.baʁ.kə.mɑ̃ vjɛ̃ dɛ.tʁ‿ a.nɔ̃.se/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`La porte d'embarquement vient d'être annoncée.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">A porta de embarque acabou de ser anunciada.</div>
+                        <div class="vocab-tip">Pronúncia: la pórte dan-bar-que-man vi-an dé-tra-non-sê</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Les passagers sont priés de se présenter à la porte B22. <span class="vocab-ipa-word">/le pa.sa.ʒe sɔ̃ pʁi.je də sə pʁe.zɑ̃.te a la pɔʁt be vɛ̃t.dø/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Les passagers sont priés de se présenter à la porte B22.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Pede-se aos passageiros que se apresentem na porta B22.</div>
+                        <div class="vocab-tip">Pronúncia: lê pa-sa-jê son pri-ê de se pre-zan-tê á la pórte bê van-dé</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Le vol est retardé à cause du mauvais temps. <span class="vocab-ipa-word">/lə vɔl ɛ ʁə.taʁ.de a koz dy mɔ.vɛ tɑ̃/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Le vol est retardé à cause du mauvais temps.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">O voo está atrasado por causa do mau tempo.</div>
+                        <div class="vocab-tip">Pronúncia: le vóle é Re-tar-dê á côze du mo-vé tan</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">L'embarquement sera commencé dans 10 minutes. <span class="vocab-ipa-word">/lɑ̃.baʁ.kə.mɑ̃ sə.ʁa kɔ.mɑ̃.se dɑ̃ di mi.nyt/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`L'embarquement sera commencé dans 10 minutes.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">O embarque será iniciado dentro de 10 minutos.</div>
+                        <div class="vocab-tip">Pronúncia: lan-bar-que-man se-Rá co-man-sê dan di mi-núte</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Le décollage est prévu à 10h. <span class="vocab-ipa-word">/lə de.kɔ.laʒ ɛ pʁe.vy a di.z‿ œʁ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Le décollage est prévu à 10h.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">A descolagem está prevista para as 10h.</div>
+                        <div class="vocab-tip">Pronúncia: le dê-co-láje é pre-vu á di-zér</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">L'atterrissage est estimé à 18h, heure locale. <span class="vocab-ipa-word">/la.tɛ.ʁi.saʒ ɛ.t‿ ɛs.ti.me a di.zɥi.t‿ œʁ œʁ lɔ.kal/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`L'atterrissage est estimé à 18h, heure locale.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">A aterragem está estimada para as 18h, hora local.</div>
+                        <div class="vocab-tip">Pronúncia: la-tê-Ri-sáje é-tés-ti-mê á di-zuí-tér, ér lo-cále</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Votre vol sera appelé dans quelques instants. <span class="vocab-ipa-word">/vɔ.tʁə vɔl sə.ʁa a.ple dɑ̃ kɛl.kə.z‿ ɛ̃s.tɑ̃/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Votre vol sera appelé dans quelques instants.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">O seu voo será chamado dentro de alguns instantes.</div>
+                        <div class="vocab-tip">Pronúncia: vó-tre vóle se-Rá a-pe-lê dan quél-que-zan-stan</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Les passagers du vol AF123 sont attendus pour l'embarquement. <span class="vocab-ipa-word">/le pa.sa.ʒe dy vɔl a.ɛf sɑ̃ vɛ̃t tʁwa sɔ̃.t‿ a.tɑ̃.dy puʁ lɑ̃.baʁ.kə.mɑ̃/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Les passagers du vol AF123 sont attendus pour l'embarquement.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Os passageiros do voo AF123 são aguardados para o embarque.</div>
+                        <div class="vocab-tip">Pronúncia: lê pa-sa-jê du vóle a-éfe san van-truá son-ta-tan-du pur lan-bar-que-man</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Le vol est complet, il n'y a plus de places disponibles. <span class="vocab-ipa-word">/lə vɔl ɛ kɔ̃.plɛ il ni a ply də plas dis.pɔ.nibl/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Le vol est complet, il n'y a plus de places disponibles.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">O voo está completo, já não há lugares disponíveis.</div>
+                        <div class="vocab-tip">Pronúncia: le vóle é com-plé, il ni á plu de plásse dis-po-ní-ble</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Les informations sur les vols sont affichées sur les écrans. <span class="vocab-ipa-word">/le.z‿ ɛ̃.fɔʁ.ma.sjɔ̃ syʁ le vɔl sɔ̃.t‿ a.fi.ʃe syʁ le.z‿ e.kʁɑ̃/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Les informations sur les vols sont affichées sur les écrans.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">As informações sobre os voos são mostradas nos ecrãs.</div>
+                        <div class="vocab-tip">Pronúncia: lê-zan-for-ma-si-on sur lê vóle son-ta-fi-xê sur lê-zê-cran</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Mon vol de correspondance a été manqué à cause du retard. <span class="vocab-ipa-word">/mɔ̃ vɔl də kɔ.ʁɛs.pɔ̃.dɑ̃s a e.te mɑ̃.ke a koz dy ʁə.taʁ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Mon vol de correspondance a été manqué à cause du retard.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">O meu voo de ligação foi perdido por causa do atraso.</div>
+                        <div class="vocab-tip">Pronúncia: mon vóle de co-Rés-pon-dânse á ê-tê man-quê á côze du Re-tár</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Grupo 2: Check-in, Bagagem e Bordo -->
+            <h4 class="title-font text-2xl text-center fr-blue-text mt-8 mb-4">Check-in, Bagagem e Bordo</h4>
+            <div class="vocab-grid">
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Les bagages sont enregistrés au comptoir d'enregistrement. <span class="vocab-ipa-word">/le ba.ɡaʒ sɔ̃.t‿ ɑ̃.ʁə.ʒis.tʁe o kɔ̃.twaʁ dɑ̃.ʁə.ʒis.tʁə.mɑ̃/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Les bagages sont enregistrés au comptoir d'enregistrement.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">As bagagens são registadas no balcão de check-in.</div>
+                        <div class="vocab-tip">Pronúncia: lê ba-gáje son-tan-Re-jis-trê ô con-tuár dan-Re-jis-tre-man</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Ma valise a été perdue pendant le voyage. <span class="vocab-ipa-word">/ma va.liz a e.te pɛʁ.dy pɑ̃.dɑ̃ lə vwa.jaʒ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Ma valise a été perdue pendant le voyage.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">A minha mala foi perdida durante a viagem.</div>
+                        <div class="vocab-tip">Pronúncia: ma va-líze á ê-tê pér-du pan-dan le vuá-iáje</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Un repas sera servi pendant le vol. <span class="vocab-ipa-word">/ɛ̃ ʁə.pa sə.ʁa sɛʁ.vi pɑ̃.dɑ̃ lə vɔl/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Un repas sera servi pendant le vol.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Uma refeição será servida durante o voo.</div>
+                        <div class="vocab-tip">Pronúncia: an Re-pá se-Rá sér-ví pan-dan le vóle</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Cette valise a été endommagée au cours du transport. <span class="vocab-ipa-word">/sɛt va.liz a e.te ɑ̃.dɔ.ma.ʒe o kuʁ dy tʁɑ̃s.pɔʁ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Cette valise a été endommagée au cours du transport.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Esta mala foi danificada durante o transporte.</div>
+                        <div class="vocab-tip">Pronúncia: séte va-líze á ê-tê an-do-ma-jê ô cúr du tran-spór</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Le billet a été acheté en ligne il y a un mois. <span class="vocab-ipa-word">/lə bi.jɛ a e.te a.ʃə.te ɑ̃ liɲ il i a ɛ̃ mwa/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Le billet a été acheté en ligne il y a un mois.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">O bilhete foi comprado online há um mês.</div>
+                        <div class="vocab-tip">Pronúncia: le bi-ié á ê-tê ax-tê an lí-nhe i li á an muá</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">La destination finale est indiquée sur le billet. <span class="vocab-ipa-word">/la dɛs.ti.na.sjɔ̃ fi.nal ɛ.t‿ ɛ̃.di.ke syʁ lə bi.jɛ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`La destination finale est indiquée sur le billet.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">O destino final está indicado no bilhete.</div>
+                        <div class="vocab-tip">Pronúncia: la dés-ti-na-si-on fi-nále é-tan-di-quê sur le bi-ié</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">L'heure locale vous sera communiquée avant l'atterrissage. <span class="vocab-ipa-word">/lœʁ lɔ.kal vu sə.ʁa kɔ.my.ni.ke a.vɑ̃ la.tɛ.ʁi.saʒ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`L'heure locale vous sera communiquée avant l'atterrissage.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">A hora local ser-vos-á comunicada antes da aterragem.</div>
+                        <div class="vocab-tip">Pronúncia: lér lo-cále vu se-Rá co-mu-ni-quê a-van la-tê-Ri-sáje</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Les bagages à main sont limités à un seul par personne. <span class="vocab-ipa-word">/le ba.ɡaʒ a mɛ̃ sɔ̃ li.mi.te a ɛ̃ sœl paʁ pɛʁ.sɔn/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Les bagages à main sont limités à un seul par personne.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">As bagagens de mão estão limitadas a uma por pessoa.</div>
+                        <div class="vocab-tip">Pronúncia: lê ba-gáje á man son li-mi-tê á an sél par pér-sóne</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Un e-mail de confirmation vous a été envoyé. <span class="vocab-ipa-word">/ɛ̃.n‿ i.mɛl də kɔ̃.fiʁ.ma.sjɔ̃ vu.z‿ a e.te ɑ̃.vwa.je/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Un e-mail de confirmation vous a été envoyé.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Um e-mail de confirmação foi-lhe enviado.</div>
+                        <div class="vocab-tip">Pronúncia: an-i-méle de con-fir-ma-si-on vu-zá ê-tê an-vuá-iê</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Le check-in peut être fait en ligne pour gagner du temps. <span class="vocab-ipa-word">/lə tʃɛ.kin pø.t‿ ɛ.tʁə fɛ.t‿ ɑ̃ liɲ puʁ ɡa.ɲe dy tɑ̃/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Le check-in peut être fait en ligne pour gagner du temps.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">O check-in pode ser feito online para poupar tempo.</div>
+                        <div class="vocab-tip">Pronúncia: le che-quíne pé-tétre fé-tan lí-nhe pur ga-nhê du tan</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Les annonces sont faites en français et en anglais. <span class="vocab-ipa-word">/le.z‿ a.nɔ̃s sɔ̃ fɛt ɑ̃ fʁɑ̃.sɛ e ɑ̃.n‿ ɑ̃.ɡlɛ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Les annonces sont faites en français et en anglais.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Os anúncios são feitos em francês e em inglês.</div>
+                        <div class="vocab-tip">Pronúncia: lê-za-nônse son féte an fran-sé e an-an-glé</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Le tapis à bagages numéro 5 a été signalé. <span class="vocab-ipa-word">/lə ta.pi a ba.ɡaʒ ny.me.ʁo sɛ̃k a e.te si.ɲa.le/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Le tapis à bagages numéro 5 a été signalé.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">O tapete de bagagens número 5 foi assinalado.</div>
+                        <div class="vocab-tip">Pronúncia: le ta-pí á ba-gáje nu-mê-Rô sank á ê-tê si-nha-lê</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Votre carte d'embarquement sera vérifiée avant de monter à bord. <span class="vocab-ipa-word">/vɔ.tʁə kaʁt dɑ̃.baʁ.kə.mɑ̃ sə.ʁa ve.ʁi.fje a.vɑ̃ də mɔ̃.te a bɔʁ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Votre carte d'embarquement sera vérifiée avant de monter à bord.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">O seu cartão de embarque será verificado antes de subir a bordo.</div>
+                        <div class="vocab-tip">Pronúncia: vó-tre cárte dan-bar-que-man se-Rá vê-Ri-fi-ê a-van de mon-tê á bór</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">L'avion sera nettoyé avant le prochain vol. <span class="vocab-ipa-word">/la.vjɔ̃ sə.ʁa nɛ.twa.je a.vɑ̃ lə pʁɔ.ʃɛ̃ vɔl/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`L'avion sera nettoyé avant le prochain vol.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">O avião será limpo antes do próximo voo.</div>
+                        <div class="vocab-tip">Pronúncia: la-vi-on se-Rá né-tuá-iê a-van le pro-xan vóle</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Les sièges ont été assignés au moment du check-in. <span class="vocab-ipa-word">/le sjɛʒ ɔ̃.t‿ e.te a.si.ɲe o mɔ.mɑ̃ dy tʃɛ.kin/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Les sièges ont été assignés au moment du check-in.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Os lugares foram atribuídos no momento do check-in.</div>
+                        <div class="vocab-tip">Pronúncia: lê si-éje on-tê-tê a-si-nhê ô mo-man du che-quíne</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">La piste de décollage est en cours de maintenance. <span class="vocab-ipa-word">/la pist də de.kɔ.laʒ ɛ.t‿ ɑ̃ kuʁ də mɛ̃.tə.nɑ̃s/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`La piste de décollage est en cours de maintenance.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">A pista de descolagem está em manutenção.</div>
+                        <div class="vocab-tip">Pronúncia: la píste de dê-co-láje é-tan cúr de man-te-nânse</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Le terminal 2 est utilisé pour les vols internationaux. <span class="vocab-ipa-word">/lə tɛʁ.mi.nal dø ɛ.t‿ y.ti.li.ze puʁ le vɔl ɛ̃.tɛʁ.na.sjɔ.no/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Le terminal 2 est utilisé pour les vols internationaux.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">O terminal 2 é usado para os voos internacionais.</div>
+                        <div class="vocab-tip">Pronúncia: le tér-mi-nál dé é-tu-ti-li-zê pur lê vóle an-tér-na-si-o-nô</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Les consignes de sécurité sont expliquées par l'équipage. <span class="vocab-ipa-word">/le kɔ̃.siɲ də se.ky.ʁi.te sɔ̃.t‿ ɛk.spli.ke paʁ le.ki.paʒ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Les consignes de sécurité sont expliquées par l'équipage.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">As instruções de segurança são explicadas pela tripulação.</div>
+                        <div class="vocab-tip">Pronúncia: lê con-sí-nhe de sê-cu-Ri-tê son-téks-pli-quê par lê-qui-páje</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Où est-ce que les bagages peuvent être récupérés ? <span class="vocab-ipa-word">/u ɛs kə le ba.ɡaʒ pœvt‿ ɛ.tʁə ʁe.ky.pe.ʁe/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Où est-ce que les bagages peuvent être récupérés ?`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Onde é que as bagagens podem ser levantadas?</div>
+                        <div class="vocab-tip">Pronúncia: u ésse que lê ba-gáje pé-vé-tre Rê-cu-pê-Rê</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Le numéro de votre siège est écrit sur votre carte. <span class="vocab-ipa-word">/lə ny.me.ʁo də vɔ.tʁə sjɛʒ ɛ.t‿ e.kʁi syʁ vɔ.tʁə kaʁt/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Le numéro de votre siège est écrit sur votre carte.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">O número do seu lugar está escrito no seu cartão.</div>
+                        <div class="vocab-tip">Pronúncia: le nu-mê-Rô de vó-tre si-éje é-tê-crí sur vó-tre cárte</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Toutes les valises seront scannées. <span class="vocab-ipa-word">/tut le va.liz sə.ʁɔ̃ ska.ne/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Toutes les valises seront scannées.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Todas as malas serão digitalizadas.</div>
+                        <div class="vocab-tip">Pronúncia: túte lê va-líze se-Ron sca-nê</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Le poids maximum autorisé pour les bagages en soute est de 23 kilos. <span class="vocab-ipa-word">/lə pwa mak.si.mɔm o.tɔ.ʁi.ze puʁ le ba.ɡaʒ ɑ̃ sut ɛ də vɛ̃t tʁwa ki.lo/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Le poids maximum autorisé pour les bagages en soute est de 23 kilos.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">O peso máximo autorizado para a bagagem de porão é de 23 quilos.</div>
+                        <div class="vocab-tip">Pronúncia: le puá ma-xi-múm ô-to-Ri-zê pur lê ba-gáje an súte é de van-truá qui-lô</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">La réservation a été confirmée par email. <span class="vocab-ipa-word">/la ʁe.zɛʁ.va.sjɔ̃ a e.te kɔ̃.fiʁ.me paʁ i.mɛl/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`La réservation a été confirmée par email.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">A reserva foi confirmada por email.</div>
+                        <div class="vocab-tip">Pronúncia: la Rê-zér-va-si-on á ê-tê con-fir-mê par i-méle</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Le décalage horaire sera de 5 heures. <span class="vocab-ipa-word">/lə de.ka.laʒ ɔ.ʁɛʁ sə.ʁa də sɛ̃k‿ œʁ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Le décalage horaire sera de 5 heures.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">A diferença horária será de 5 horas.</div>
+                        <div class="vocab-tip">Pronúncia: le dê-ca-láje ô-Rér se-Rá de sank-ér</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Grupo 3: Segurança e Imigração (Passiva) -->
+            <h4 class="title-font text-2xl text-center fr-blue-text mt-8 mb-4">Segurança e Imigração</h4>
+            <div class="vocab-grid">
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Votre passeport sera contrôlé par l'agent de police. <span class="vocab-ipa-word">/vɔ.tʁə pas.pɔʁ sə.ʁa kɔ̃.tʁo.le paʁ la.ʒɑ̃ də pɔ.lis/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Votre passeport sera contrôlé par l'agent de police.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">O seu passaporte será controlado pelo agente da polícia.</div>
+                        <div class="vocab-tip">Pronúncia: vó-tre pásse-pór se-Rá con-trô-lê par la-jan de po-lísse</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Tous les liquides doivent être placés dans un sac transparent. <span class="vocab-ipa-word">/tu le li.kid dwavt‿ ɛ.tʁə pla.se dɑ̃.z‿ ɛ̃ sak tʁɑ̃s.pa.ʁɑ̃/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Tous les liquides doivent être placés dans un sac transparent.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Todos os líquidos devem ser colocados num saco transparente.</div>
+                        <div class="vocab-tip">Pronúncia: tu lê li-quíde duá-vé-tre pla-sê dan-zan sác tran-spa-Ran</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Mon sac à dos a été contrôlé par la sécurité. <span class="vocab-ipa-word">/mɔ̃ sak a do a e.te kɔ̃.tʁo.le paʁ la se.ky.ʁi.te/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Mon sac à dos a été contrôlé par la sécurité.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">A minha mochila foi controlada pela segurança.</div>
+                        <div class="vocab-tip">Pronúncia: mon sác á dô á ê-tê con-trô-lê par la sê-cu-Ri-tê</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Les ceintures de sécurité doivent être attachées. <span class="vocab-ipa-word">/le sɛ̃.tyʁ də se.ky.ʁi.te dwavt‿ ɛ.tʁ‿ a.ta.ʃe/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Les ceintures de sécurité doivent être attachées.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Os cintos de segurança devem ser apertados.</div>
+                        <div class="vocab-tip">Pronúncia: lê san-túr de sê-cu-Ri-tê duá-vé-tra-ta-xê</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Les ordinateurs portables doivent être sortis du sac. <span class="vocab-ipa-word">/le.z‿ ɔʁ.di.na.tœʁ pɔʁ.tabl dwavt‿ ɛ.tʁə sɔʁ.ti dy sak/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Les ordinateurs portables doivent être sortis du sac.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Os computadores portáteis devem ser retirados da mala.</div>
+                        <div class="vocab-tip">Pronúncia: lê-zor-di-na-tér por-tá-ble duá-vé-tre sor-tí du sác</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">La douane peut inspecter vos bagages. <span class="vocab-ipa-word">/la dwan pø.t‿ ɛ̃s.pɛk.te vo ba.ɡaʒ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`La douane peut inspecter vos bagages.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">A alfândega pode inspecionar as suas bagagens.</div>
+                        <div class="vocab-tip">Pronúncia: la duáne pé-tan-spec-tê vô ba-gáje</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Vos bagages peuvent être inspectés par la douane. <span class="vocab-ipa-word">/vo ba.ɡaʒ pœvt‿ ɛ.tʁ‿ ɛ̃s.pɛk.te paʁ la dwan/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Vos bagages peuvent être inspectés par la douane.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">As suas bagagens podem ser inspecionadas pela alfândega.</div>
+                        <div class="vocab-tip">Pronúncia: vô ba-gáje pé-vé-tran-spec-tê par la duáne</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Une pièce d'identité vous sera demandée. <span class="vocab-ipa-word">/yn pjɛs di.dɑ̃.ti.te vu sə.ʁa də.mɑ̃.de/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Une pièce d'identité vous sera demandée.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Um documento de identificação ser-lhe-á pedido.</div>
+                        <div class="vocab-tip">Pronúncia: un pi-ésse di-dan-ti-tê vu se-Rá de-man-dê</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Les téléphones portables doivent être mis en mode avion. <span class="vocab-ipa-word">/le te.le.fɔn pɔʁ.tabl dwavt‿ ɛ.tʁə mi.z‿ ɑ̃ mɔd a.vjɔ̃/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Les téléphones portables doivent être mis en mode avion.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Os telemóveis devem ser postos em modo de voo.</div>
+                        <div class="vocab-tip">Pronúncia: lê tê-lê-fóne por-tá-ble duá-vé-tre mí-zan móde a-vi-on</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Un formulaire d'immigration doit être rempli par tous les non-résidents. <span class="vocab-ipa-word">/ɛ̃ fɔʁ.my.lɛʁ di.mi.ɡʁa.sjɔ̃ dwat‿ ɛ.tʁə ʁɑ̃.pli paʁ tu le nɔ̃ ʁe.zi.dɑ̃/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Un formulaire d'immigration doit être rempli par tous les non-résidents.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Um formulário de imigração deve ser preenchido por todos os não-residentes.</div>
+                        <div class="vocab-tip">Pronúncia: an for-mu-lér di-mi-gra-si-on duá-té-tre Ran-plí par tu lê non Rê-zi-dan</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Les objets pointus sont interdits en cabine. <span class="vocab-ipa-word">/le.z‿ ɔb.ʒɛ pwɛ̃.ty sɔ̃.t‿ ɛ̃.tɛʁ.di ɑ̃ ka.bin/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Les objets pointus sont interdits en cabine.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Os objetos pontiagudos são proibidos na cabine.</div>
+                        <div class="vocab-tip">Pronúncia: lê-zob-jé puan-tu son-tan-tér-dí an ca-bíne</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Une navette gratuite est mise à votre disposition pour aller à l'autre terminal. <span class="vocab-ipa-word">/yn na.vɛt ɡʁa.tɥit ɛ mi.z‿ a vɔ.tʁə dis.po.zi.sjɔ̃ puʁ a.le a lo.tʁə tɛʁ.mi.nal/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Une navette gratuite est mise à votre disposition pour aller à l'autre terminal.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Um vaivém gratuito é posto à sua disposição para ir para o outro terminal.</div>
+                        <div class="vocab-tip">Pronúncia: un na-véte gra-tuíte é mí-za vó-tre dis-pô-zi-si-on pur a-lê á lô-tre tér-mi-nál</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Votre passeport a été tamponné par l'officier d'immigration. <span class="vocab-ipa-word">/vɔ.tʁə pas.pɔʁ a e.te tɑ̃.pɔ.ne paʁ lɔ.fi.sje di.mi.ɡʁa.sjɔ̃/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Votre passeport a été tamponné par l'officier d'immigration.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">O seu passaporte foi carimbado pelo oficial da imigração.</div>
+                        <div class="vocab-tip">Pronúncia: vó-tre pásse-pór á ê-tê tan-po-nê par lô-fi-si-ê di-mi-gra-si-on</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Secção 4: Texto e Quiz -->
+        <section>
+            <h3 class="section-header"><span>✍️</span>Texto e Quiz</h3>
+            <div class="text-container">
+                <h4 class="title-font text-xl text-blue-800 mb-4 border-b border-gray-200 pb-2">Un Voyage Mouvementé</h4>
+                <p class="text-gray-700">
+                    La semaine dernière, un voyage important a été organisé par mon entreprise. Je devais aller à une conférence à Montréal. Mon billet a été réservé par ma secrétaire il y a un mois. Le jour du départ, je suis arrivé à l'aéroport Charles de Gaulle. Une fois sur place, j'ai vu que beaucoup de vols étaient retardés à cause de la météo. Heureusement, mon vol n'était pas concerné.
+                </p>
+                <p class="text-gray-700 mt-4">
+                    Mes bagages ont été enregistrés rapidement au comptoir. Ensuite, je me suis dirigé vers le contrôle de sécurité. Mon sac à dos a été scanné par un agent. Les objets électroniques ont été sortis de mon sac, comme demandé. Après le contrôle, mon passeport a été vérifié par un policier à la frontière. Tout s'est bien passé.
+                </p>
+                <p class="text-gray-700 mt-4">
+                    J'ai attendu dans la salle d'embarquement. La porte d'embarquement, la C34, a été annoncée avec un peu de retard. Tous les passagers ont été appelés par groupes. Une fois dans l'avion, les consignes de sécurité nous ont été expliquées par l'équipage. Le vol a été long, mais un bon film a été diffusé et un repas chaud a été servi. Finalement, l'avion a atterri et nous avons été accueillis par une annonce du pilote.
+                </p>
+            </div>
+            
+            <div class="quiz-container">
+                <h4 class="title-font text-xl text-blue-800 mb-4 border-b border-blue-200 pb-2">Quiz de Compreensão</h4>
+                <ol>
+                    <li>Par qui le billet d'avion a-t-il été réservé ?
+                        <ul><li>A) Par le voyageur lui-même.</li><li>B) Par la compagnie aérienne.</li><li>C) Par sa secrétaire.</li></ul>
+                    </li>
+                    <li class="mt-4">Qu'est-ce qui a été contrôlé par la sécurité ?
+                        <ul><li>A) Uniquement son passeport.</li><li>B) Son sac à dos.</li><li>C) Sa valise de soute.</li></ul>
+                    </li>
+                    <li class="mt-4">Qu'est-ce qui a été servi pendant le vol ?
+                        <ul><li>A) Un repas chaud et un film.</li><li>B) Uniquement des boissons.</li><li>C) Des sandwichs et des snacks.</li></ul>
+                    </li>
+                </ol>
+                <details>
+                    <summary>Ver Gabarito do Quiz</summary>
+                    <div class="answer">1-C, 2-B, 3-A</div>
+                </details>
+            </div>
+        </section>
+
+        <!-- Secção 5: Vocabulário da Aula (Convertido para Cards Mobile) -->
+        <section>
+            <h3 class="section-header"><span>📚</span>Vocabulário da Aula</h3>
+            
+            <div class="vocab-grid">
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">L'aéroport (m) <span class="vocab-ipa-word">/la.e.ʁɔ.pɔʁ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`L'aéroport`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">O aeroporto</div>
+                        <div class="vocab-tip">Pronúncia: la-ê-Ro-pór</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Le vol <span class="vocab-ipa-word">/lə vɔl/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Le vol`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">O voo</div>
+                        <div class="vocab-tip">Pronúncia: le vóle</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Le billet (d'avion) <span class="vocab-ipa-word">/lə bi.jɛ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Le billet d'avion`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">O bilhete (de avião)</div>
+                        <div class="vocab-tip">Pronúncia: le bi-ié</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Le passager / La passagère <span class="vocab-ipa-word">/lə pa.sa.ʒe/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Le passager. La passagère.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">O/A passageiro(a)</div>
+                        <div class="vocab-tip">Pronúncia: le pa-sa-jê</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Le check-in / L'enregistrement <span class="vocab-ipa-word">/lɑ̃.ʁə.ʒis.tʁə.mɑ̃/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`L'enregistrement`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">O check-in / O registo</div>
+                        <div class="vocab-tip">Pronúncia: lan-Re-jis-tre-man</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">La valise <span class="vocab-ipa-word">/la va.liz/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`La valise`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">A mala</div>
+                        <div class="vocab-tip">Pronúncia: la va-líze</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Les bagages (m) <span class="vocab-ipa-word">/le ba.ɡaʒ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Les bagages`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">A bagagem</div>
+                        <div class="vocab-tip">Pronúncia: lê ba-gáje</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Le bagage à main <span class="vocab-ipa-word">/lə ba.ɡaʒ‿ a mɛ̃/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Le bagage à main`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">A bagagem de mão</div>
+                        <div class="vocab-tip">Pronúncia: le ba-gá-ja man</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">La carte d'embarquement <span class="vocab-ipa-word">/la kaʁt dɑ̃.baʁ.kə.mɑ̃/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`La carte d'embarquement`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">O cartão de embarque</div>
+                        <div class="vocab-tip">Pronúncia: la cárte dan-bar-que-man</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">La porte d'embarquement <span class="vocab-ipa-word">/la pɔʁt dɑ̃.baʁ.kə.mɑ̃/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`La porte d'embarquement`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">A porta de embarque</div>
+                        <div class="vocab-tip">Pronúncia: la pórte dan-bar-que-man</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">La sécurité <span class="vocab-ipa-word">/la se.ky.ʁi.te/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`La s\u00e9curit\u00e9`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">A segurança</div>
+                        <div class="vocab-tip">Pronúncia: la sê-cu-Ri-tê</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">La douane <span class="vocab-ipa-word">/la dwan/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`La douane`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">A alfândega</div>
+                        <div class="vocab-tip">Pronúncia: la duáne</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Le passeport <span class="vocab-ipa-word">/lə pas.pɔʁ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Le passeport`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">O passaporte</div>
+                        <div class="vocab-tip">Pronúncia: le pásse-pór</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Le décollage <span class="vocab-ipa-word">/lə de.kɔ.laʒ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Le d\u00e9collage`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">A descolagem</div>
+                        <div class="vocab-tip">Pronúncia: le dê-co-láje</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">L'atterrissage (m) <span class="vocab-ipa-word">/la.tɛ.ʁi.saʒ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`L'atterrissage`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">A aterragem</div>
+                        <div class="vocab-tip">Pronúncia: la-tê-Ri-sáje</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Le terminal <span class="vocab-ipa-word">/lə tɛʁ.mi.nal/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Le terminal`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">O terminal</div>
+                        <div class="vocab-tip">Pronúncia: le tér-mi-nál</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Annuler <span class="vocab-ipa-word">/a.ny.le/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Annuler`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Cancelar</div>
+                        <div class="vocab-tip">Pronúncia: a-nu-lê</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Retarder <span class="vocab-ipa-word">/ʁə.taʁ.de/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Retarder`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Atrasar</div>
+                        <div class="vocab-tip">Pronúncia: Re-tar-dê</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">L'équipage (m) <span class="vocab-ipa-word">/le.ki.paʒ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`L'\u00e9quipage`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">A tripulação</div>
+                        <div class="vocab-tip">Pronúncia: lê-qui-páje</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">La compagnie aérienne <span class="vocab-ipa-word">/la kɔ̃.pa.ɲi a.e.ʁjɛn/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`La compagnie a\u00e9rienne`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">A companhia aérea</div>
+                        <div class="vocab-tip">Pronúncia: la com-pa-nhí a-ê-Ri-éne</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Secção 6: Exercícios Práticos -->
+        <section>
+            <h3 class="section-header"><span>✏️</span>Exercícios Práticos</h3>
+            <div class="exercises-container">
+                <p class="mb-4">Transforme as frases da voz ativa para a voz passiva.</p>
+                <ol class="list-decimal pl-5 space-y-4">
+                    <li>L'agent contrôle les passeports. -> Les passeports <span class="fill-in-blank"></span> par l'agent.</li>
+                    <li>La compagnie a annulé le vol. -> Le vol <span class="fill-in-blank"></span> par la compagnie.</li>
+                    <li>Le pilote fera une annonce. -> Une annonce <span class="fill-in-blank"></span> par le pilote.</li>
+                    <li>La sécurité inspecte tous les sacs. -> Tous les sacs <span class="fill-in-blank"></span> par la sécurité.</li>
+                    <li>L'équipage a servi le repas. -> Le repas <span class="fill-in-blank"></span> par l'équipage.</li>
+                    <li>On a trouvé votre valise. -> Votre valise <span class="fill-in-blank"></span>.</li>
+                    <li>Le mécanicien réparera l'avion. -> L'avion <span class="fill-in-blank"></span> par le mécanicien.</li>
+                    <li>La police a vérifié les identités. -> Les identités <span class="fill-in-blank"></span> par la police.</li>
+                    <li>On doit enregistrer les bagages. -> Les bagages doivent <span class="fill-in-blank"></span>.</li>
+                    <li>Le personnel de bord aide les passagers. -> Les passagers <span class="fill-in-blank"></span> par le personnel de bord.</li>
+                </ol>
+                <p class="mt-8 mb-4">Agora, transforme da passiva para a ativa.</p>
+                <ol class="list-decimal pl-5 space-y-4" start="11">
+                    <li>La porte a été fermée par l'hôtesse. -> L'hôtesse <span class="fill-in-blank"></span> la porte.</li>
+                    <li>Les billets sont vendus par l'agence. -> L'agence <span class="fill-in-blank"></span> les billets.</li>
+                    <li>La destination sera choisie par nous. -> Nous <span class="fill-in-blank"></span> la destination.</li>
+                    <li>Le café a été offert par la compagnie. -> La compagnie <span class="fill-in-blank"></span> le café.</li>
+                    <li>Les règles sont expliquées par le pilote. -> Le pilote <span class="fill-in-blank"></span> les règles.</li>
+                </ol>
+                <details>
+                    <summary>Ver Gabarito dos Exercícios</summary>
+                    <div class="answer">
+                        1. sont contrôlés | 2. a été annulé | 3. sera faite | 4. sont inspectés | 5. a été servi | 6. a été trouvée | 7. sera réparé | 8. ont été vérifiées | 9. être enregistrés | 10. sont aidés | 11. a fermé | 12. vend | 13. choisirons | 14. a offert | 15. explique
+                    </div>
+                </details>
+            </div>
+        </section>
+        
+        <!-- Secção 7: Conclusão -->
+        <section>
+            <h3 class="section-header"><span>🏁</span>Conclusão e Como Continuar a Aprender</h3>
+            <div class="grammar-box">
+                <p><strong>Félicitations !</strong> Chegou ao fim da Aula 31 e dominou a voz passiva. Esta estrutura é um sinal de um domínio mais avançado da língua, permitindo-lhe variar o seu estilo e soar mais formal, tal como a comunicação que se ouve em aeroportos, notícias ou documentos oficiais. Saber quando e como usá-la vai enriquecer muito a sua expressão escrita e oral.</p>
+                
+                <h4 class="mt-4 mb-2 text-xl font-bold">Dicas para praticar:</h4>
+                <ul class="list-disc pl-5 space-y-2 text-gray-700">
+                    <li><strong>Seja o Porta-voz do Aeroporto:</strong> Crie os seus próprios anúncios de aeroporto usando a voz passiva. "Le vol 345 pour Porto est retardé." "Les bagages pour le vol de Rome seront livrés sur le tapis 3."</li>
+                    <li><strong>Leia Títulos de Notícias:</strong> Os jornais franceses usam a voz passiva constantemente. Tente identificar as frases passivas e transformá-las mentalmente para a voz ativa para compreender melhor a estrutura.</li>
+                    <li><strong>Transforme Frases:</strong> Pegue em frases ativas simples e pratique a sua transformação para a voz passiva em diferentes tempos verbais. "Je mange la pomme" -> "La pomme est mangée par moi".</li>
+                </ul>
+                <p class="mt-4 text-center">Na próxima aula, vamos continuar a nossa viagem, mas desta vez vamos chegar ao destino: o <strong>hotel</strong>! Aprenderá a fazer o check-in, a solicitar serviços e a resolver problemas no seu alojamento. <strong class="fr-blue-text">Bon voyage et à bientôt !</strong></p>
+            </div>
+        </section>
+
+        <!-- Botão Voltar ao Menu (RODAPÉ) -->
+        <a href="https://espaco-liberdade.github.io/FRA/" class="menu-btn mt-8">
+            ⬅ VOLTAR AO MENU PRINCIPAL
+        </a>
+
+        <!-- Rodapé Visual -->
+        <footer class="page-footer">
+            <p class="text-xs text-gray-500">Apostila de Francês Completa - Aula 31</p>
+            <div class="footer-line">
+                <div class="w-1/3 fr-blue-bg"></div>
+                <div class="w-1/3 bg-white"></div>
+                <div class="w-1/3 fr-red-bg"></div>
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- SCRIPT DE ÁUDIO (Web Speech API Otimizada) -->
+    <script>
+        let voices = [];
+        
+        // Função para carregar as vozes do sistema
+        function loadVoices() { 
+            voices = window.speechSynthesis.getVoices(); 
+        }
+        
+        // Gatilho essencial para carregamento assíncrono no Mobile/Android
+        if (window.speechSynthesis.onvoiceschanged !== undefined) {
+            window.speechSynthesis.onvoiceschanged = loadVoices;
+        }
+        
+        // Tentativa de carregamento imediato
+        loadVoices();
+
+        // Função de disparo do Áudio Nativo
+        function playAudio(text) {
+            if ('speechSynthesis' in window) {
+                // Cancela o áudio atual caso o aluno clique rapidamente em outro
+                window.speechSynthesis.cancel();
+
+                // Converte para minúsculas para otimizar leitura silábica/fonética
+                const textToRead = text.toLowerCase();
+                const utterance = new SpeechSynthesisUtterance(textToRead);
+                
+                // Força o idioma para FRANCÊS
+                utterance.lang = 'fr-FR'; 
+                utterance.rate = 0.85; // Velocidade ideal para aprendizagem
+
+                // Recarrega vozes se a array estiver vazia (bug comum no Android)
+                if (voices.length === 0) {
+                    voices = window.speechSynthesis.getVoices();
+                }
+                
+                // LÓGICA DE SELEÇÃO INTELIGENTE DE VOZ (Anti-sotaque Português)
+                let targetVoice = voices.find(voice => 
+                    voice.lang === 'fr-FR' && (voice.name.includes('Premium') || voice.name.includes('Google') || voice.name.includes('Enhanced') || voice.name.includes('Thomas') || voice.name.includes('Marie'))
+                );
+
+                if (!targetVoice) {
+                    targetVoice = voices.find(voice => voice.lang === 'fr-FR' && !voice.localService);
+                }
+
+                if (!targetVoice) {
+                    targetVoice = voices.find(voice => voice.lang === 'fr-FR');
+                }
+
+                if (!targetVoice) {
+                    targetVoice = voices.find(voice => voice.lang.startsWith('fr'));
+                }
+
+                if (targetVoice) {
+                    utterance.voice = targetVoice;
+                }
+
+                // Toca o áudio
+                window.speechSynthesis.speak(utterance);
+            } else {
+                alert("Desculpe, a tecnologia de áudio não é suportada no seu navegador. Tente utiliser le Google Chrome ou Safari.");
+            }
+        }
+    </script>
+</body>
+</html>
